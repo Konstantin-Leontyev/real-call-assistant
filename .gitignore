@@ -1,0 +1,16 @@
+node_modules/
+.env
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE / редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
